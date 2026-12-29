@@ -1,0 +1,23 @@
+{
+  "name": "notbyhand",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "See what makes a website look made with AI, circled on the page, and how to fix it.",
+  "license": "MIT",
+  "author": "Cuéllar Design (https://cuellardesign.es)",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "notbyhand": "cli.mjs"
+  },
+  "scripts": {
+    "start": "node servidor.mjs",
+    "check": "node cli.mjs",
+    "test": "node --test tests/puntuacion.test.mjs tests/fallos.test.mjs tests/motor.test.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.50.0"
+  }
+}

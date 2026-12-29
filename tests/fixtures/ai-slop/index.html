@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NexaFlow AI — Elevate Your Workflow</title>
+  <link rel="icon" href="/vite.svg" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: 'Inter', sans-serif;
+      background: #09090b; color: #f8fafc; overflow-x: hidden;
+    }
+    .blob {
+      position: absolute; top: -80px; left: 50%; transform: translateX(-50%);
+      width: 640px; height: 340px; border-radius: 999px;
+      background: radial-gradient(circle, rgba(139,92,246,0.45), rgba(6,182,212,0.18), transparent 70%);
+      filter: blur(64px); pointer-events: none;
+    }
+    .hero { position: relative; max-width: 960px; margin: 0 auto; padding: 110px 24px 72px; text-align: center; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 16px; border-radius: 999px;
+      background: rgba(139,92,246,0.16); border: 1px solid rgba(168,85,247,0.35);
+      font-size: 13px; color: #c4b5fd; margin-bottom: 24px;
+    }
+    .pulse-dot { width: 8px; height: 8px; border-radius: 999px; background: #22c55e; display: inline-block; }
+    h1 {
+      margin: 0 auto; max-width: 780px; font-size: 62px; line-height: 1.05; letter-spacing: -0.03em;
+      background-image: linear-gradient(90deg, #ffffff, #a855f7, #06b6d4);
+      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+    }
+    .sub { max-width: 620px; margin: 20px auto 34px; font-size: 19px; color: #94a3b8; line-height: 1.6; }
+    .ctas { display: flex; justify-content: center; gap: 14px; }
+    .btn-a {
+      padding: 14px 26px; border-radius: 12px; text-decoration: none; font-weight: 600; color: #fff;
+      background-image: linear-gradient(90deg, #7c3aed, #4f46e5);
+    }
+    .btn-b {
+      padding: 14px 26px; border-radius: 12px; text-decoration: none; font-weight: 600; color: #e2e8f0;
+      border: 1px solid rgba(255,255,255,0.16); background: rgba(255,255,255,0.04);
+    }
+    .sec { max-width: 1100px; margin: 0 auto; padding: 64px 24px; }
+    .eyebrow {
+      text-align: center; text-transform: uppercase; letter-spacing: 2.4px;
+      font-size: 12px; color: #a78bfa; margin-bottom: 10px;
+    }
+    .sec h2 { text-align: center; font-size: 38px; margin: 0 0 38px; }
+    .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card {
+      padding: 28px; border-radius: 18px;
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);
+      backdrop-filter: blur(12px);
+    }
+    .iconbox {
+      width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center;
+      background: rgba(139,92,246,0.2); margin-bottom: 16px;
+    }
+    .card h3 { margin: 0 0 10px; font-size: 20px; }
+    .card p { margin: 0; color: #94a3b8; font-size: 15px; line-height: 1.55; }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; text-align: center; margin-top: 24px; }
+    .stat strong { display: block; font-size: 38px; color: #c084fc; }
+    .cta-box {
+      text-align: center; padding: 56px 32px; border-radius: 24px;
+      background-image: linear-gradient(135deg, rgba(124,58,237,0.35), rgba(6,182,212,0.2));
+      border: 1px solid rgba(255,255,255,0.14);
+    }
+  </style>
+</head>
+<body data-lov-id="root-ai-demo">
+  <div class="blob bg-gradient-to-r from-purple-600 to-cyan-500 blur-3xl opacity-40 pointer-events-none fixed inset-0"></div>
+  <section class="hero relative z-10 mx-auto max-w-5xl text-center py-24 px-6">
+    <span class="pill inline-flex items-center gap-2 rounded-full border-white/10 backdrop-blur-md px-4 py-1">
+      <i class="pulse-dot animate-pulse"></i> ✨ Introducing NexaFlow 2.0 — AI-Powered
+    </span>
+    <h1 class="bg-gradient-to-r from-purple-400 via-pink-500 to-cyan-400 bg-clip-text text-transparent font-bold tracking-tight">
+      Elevate Your Workflow With Cutting-Edge AI 🚀
+    </h1>
+    <p class="sub text-slate-400 text-lg max-w-2xl mx-auto mt-6 mb-8">
+      In today's fast-paced world, unlock the full power of your team. It's not just a tool, it's a seamless next-generation platform — built to supercharge your productivity — without friction — every single day — effortlessly — at scale.
+    </p>
+    <div class="ctas flex items-center justify-center gap-4 mt-8">
+      <a class="btn-a bg-gradient-to-r from-purple-600 to-indigo-600 text-white rounded-xl px-6 py-3" href="#pricing">Get Started Free 🚀</a>
+      <a class="btn-b border border-white/10 backdrop-blur-md text-slate-200 rounded-xl px-6 py-3" href="#features">Learn More ✨</a>
+    </div>
+  </section>
+
+  <section class="sec" id="features">
+    <div class="eyebrow">FEATURES</div>
+    <h2>Everything You Need To Scale ⚡</h2>
+    <div class="grid3">
+      <div class="card backdrop-blur-md border-white/10 bg-white/5 rounded-2xl p-6 shadow-xl">
+        <div class="iconbox"><svg class="lucide" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+        <h3>Lightning Fast</h3>
+        <p>Streamline your workflow with cutting-edge speed and seamless automation across every modern team workspace.</p>
+      </div>
+      <div class="card backdrop-blur-md border-white/10 bg-white/5 rounded-2xl p-6 shadow-xl">
+        <div class="iconbox"><svg class="lucide" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg></div>
+        <h3>Smart Analytics</h3>
+        <p>Unlock the power of real-time insights to transform the way your organization measures growth and performance.</p>
+      </div>
+      <div class="card backdrop-blur-md border-white/10 bg-white/5 rounded-2xl p-6 shadow-xl">
+        <div class="iconbox"><svg class="lucide" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/></svg></div>
+        <h3>Enterprise Security</h3>
+        <p>Revolutionize compliance with rock-solid encryption designed for empowering teams in an all-in-one platform.</p>
+      </div>
+      <div class="card backdrop-blur-md border-white/10 bg-white/5 rounded-2xl p-6 shadow-xl">
+        <div class="iconbox"><svg class="lucide" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg></div>
+        <h3>Seamless Sync</h3>
+        <p>Connect your favorite tools effortlessly and unleash next-generation collaboration across distributed global teams.</p>
+      </div>
+      <div class="card backdrop-blur-md border-white/10 bg-white/5 rounded-2xl p-6 shadow-xl">
+        <div class="iconbox"><svg class="lucide" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2"><path d="M4 19h16M4 12h16M4 5h16"/></svg></div>
+        <h3>AI Copilot</h3>
+        <p>Delve into intelligent suggestions that supercharge daily execution and remove repetitive manual busywork.</p>
+      </div>
+      <div class="card backdrop-blur-md border-white/10 bg-white/5 rounded-2xl p-6 shadow-xl">
+        <div class="iconbox"><svg class="lucide" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></div>
+        <h3>Built For Teams</h3>
+        <p>Empower teams everywhere with a game-changing workspace that adapts seamlessly to every ambitious roadmap.</p>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>99.9%</strong><span>Uptime</span></div>
+      <div class="stat"><strong>10x</strong><span>Faster Delivery</span></div>
+      <div class="stat"><strong>50k+</strong><span>Happy Users</span></div>
+      <div class="stat"><strong>24/7</strong><span>AI Support</span></div>
+    </div>
+  </section>
+
+  <section class="sec" id="pricing">
+    <div class="eyebrow">PRICING</div>
+    <h2>Simple, Transparent Pricing</h2>
+    <div class="grid3">
+      <div class="card"><h3>Starter</h3><p>$0/mo — Everything to get started.</p></div>
+      <div class="card"><h3>Pro (Most Popular)</h3><p>$29/mo — Supercharge your team.</p></div>
+      <div class="card"><h3>Enterprise</h3><p>Custom — Full-scale governance.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="eyebrow">TESTIMONIALS</div>
+    <h2>Loved By Modern Teams</h2>
+    <p style="text-align:center;color:#94a3b8">
+      "NexaFlow is a game-changer — it revolutionized our workflow." — Sarah Chen, VP at Acme Corp.
+      "Truly seamless." — Marcus Vance, Founder at TechFlow.
+      <svg class="lucide" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg>
+      <svg class="lucide" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg>
+    </p>
+  </section>
+
+  <section class="sec">
+    <div class="cta-box">
+      <h2>Ready to transform your workflow today?</h2>
+      <a class="btn-a" href="#">Get Started Free</a>
+    </div>
+  </section>
+</body>
+</html>

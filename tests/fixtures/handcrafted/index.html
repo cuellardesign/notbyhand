@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Panadería Horno Viejo — El Cuervo de Sevilla</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23231f1a'/><text x='9' y='23' fill='%23f6f3eb' font-size='18' font-family='Georgia'>H</text></svg>" />
+  <style>
+    @font-face {
+      font-family: 'Bricolage';
+      src: url('/fuentes/bricolage.woff2') format('woff2');
+      font-weight: 400 800;
+    }
+    @font-face {
+      font-family: 'Jost';
+      src: url('/fuentes/jost.woff2') format('woff2');
+      font-weight: 400 700;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: #f6f3eb; color: #231f1a;
+      font: 17px/1.6 'Jost', Georgia, serif;
+    }
+    header {
+      max-width: 1080px; margin: 0 auto; padding: 26px 24px;
+      display: flex; justify-content: space-between; align-items: baseline;
+      border-bottom: 1px solid #d9d2c3;
+    }
+    .brand { font-family: 'Bricolage', serif; font-weight: 800; font-size: 22px; letter-spacing: -0.02em; }
+    nav a { margin-left: 24px; color: #231f1a; text-decoration: none; font-size: 15px; }
+    main { max-width: 1080px; margin: 0 auto; padding: 64px 24px 80px; }
+    .hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: end; }
+    h1 {
+      font-family: 'Bricolage', serif; font-size: 56px; line-height: 1.02;
+      letter-spacing: -0.03em; margin: 0 0 20px; text-align: left;
+    }
+    .lead { margin: 0 0 28px; color: #544d42; font-size: 19px; max-width: 44ch; }
+    .btn {
+      display: inline-block; padding: 13px 22px; background: #231f1a; color: #f6f3eb;
+      text-decoration: none; border-radius: 6px; font-weight: 600;
+    }
+    .foto-marco {
+      background: #e5decb; border-radius: 8px; padding: 28px;
+      border: 1px solid #d4cbb8;
+    }
+    .foto-marco svg { width: 100%; height: auto; display: block; }
+    .horneado { margin-top: 72px; display: grid; grid-template-columns: 1fr 2fr; gap: 40px; border-top: 1px solid #d9d2c3; padding-top: 40px; }
+    h2 { font-family: 'Bricolage', serif; font-size: 30px; margin: 0; }
+    .lista-pan { list-style: none; padding: 0; margin: 0; }
+    .lista-pan li { display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid #e1dacb; }
+    footer {
+      max-width: 1080px; margin: 0 auto; padding: 28px 24px 56px;
+      border-top: 1px solid #d9d2c3; font-size: 14.5px; color: #61594d;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Horno Viejo</div>
+    <nav>
+      <a href="#horneado">Panes del día</a>
+      <a href="#contacto">Dónde estamos</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Pan de masa madre horneado cada madrugada desde 1984.</h1>
+        <p class="lead">Amasamos con harina molida a la piedra de Cádiz y fermentación lenta de 24 horas en nuestro obrador de la calle Fernando Cámara.</p>
+        <a class="btn" href="#contacto">Encargar hogaza por teléfono</a>
+      </div>
+      <div class="foto-marco">
+        <svg viewBox="0 0 420 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hogaza recién salida del horno de leña">
+          <rect width="420" height="300" fill="#d9ccb4"/>
+          <ellipse cx="210" cy="185" rx="145" ry="78" fill="#8b5a2b"/>
+          <path d="M115 165 Q210 115 305 165" stroke="#f3e5c8" stroke-width="6" fill="none"/>
+          <path d="M145 190 Q210 155 275 190" stroke="#f3e5c8" stroke-width="4" fill="none"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="horneado" id="horneado">
+      <h2>Lo que sale hoy del horno</h2>
+      <ul class="lista-pan">
+        <li><span>Hogaza de trigo recio (1 kg)</span><strong>3,40 €</strong></li>
+        <li><span>Mollete de pueblo (bolsa de 4)</span><strong>2,20 €</strong></li>
+        <li><span>Pan de centeno y nueces</span><strong>3,80 €</strong></li>
+        <li><span>Torta de aceite de oliva virgen</span><strong>1,90 €</strong></li>
+      </ul>
+    </section>
+  </main>
+  <footer id="contacto">
+    <div>C/ Fernando Cámara 14, El Cuervo de Sevilla · Tel. +34 955 97 12 04 · Abierto de 07:30 a 14:30</div>
+    <div>Aviso legal · Política de privacidad · Horno Viejo S.L.</div>
+  </footer>
+</body>
+</html>

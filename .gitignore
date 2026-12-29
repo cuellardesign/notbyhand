@@ -1,0 +1,8 @@
+node_modules/
+.notbyhand/
+NotByHand.exe
+NotByHand.nuevo.exe
+*.zip
+*.log
+.DS_Store
+Thumbs.db
